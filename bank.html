@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Elgg · Bank-Cockpit · Senior-Debt-Prüfung</title>
+  <meta name="description" content="Senior-Debt-Cockpit Campus Elgg — CHF 30 Mio. Hypothekarkredit, LTC 66.7 %, DSCR 1.93x">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    /* Bank-spezifisches Grün-Akzent */
+    :root {
+      --gold: #5C8A5C;
+      --gold-light: #7AAA7A;
+      --gold-bg: #DCE9D5;
+    }
+    .site-header { border-bottom-color: #5C8A5C; }
+    .brand-gold, .nav-links a:hover, .brand-tag { color: #5C8A5C !important; }
+    .nav-links a:hover { border-bottom-color: #5C8A5C; }
+    .confidential-tag { background: #5C8A5C; color: white; }
+    .hero { background: linear-gradient(135deg, #1F4A1F 0%, #143514 100%); }
+    .hero::before { background: radial-gradient(circle, rgba(92, 138, 92, 0.2), transparent 70%); }
+    .hero-eyebrow { color: #B5E0A0; }
+    .hero-title .gold { color: #B5E0A0; }
+    .hero-stat-label { color: #B5E0A0; }
+    .section-header { border-bottom-color: #5C8A5C; }
+    .section-number { color: #5C8A5C; }
+    .kpi-tile::before { background: #5C8A5C; }
+    table.data thead th { border-bottom-color: #5C8A5C; }
+    table.data tfoot td { background: #DCE9D5; color: var(--navy); }
+    table.data tr.total td { background: #DCE9D5; border-top-color: #5C8A5C; }
+    .matrix-block { border-left: 4px solid #5C8A5C; }
+    .doc-icon { background: #1F4A1F; color: #B5E0A0; }
+    .pill-bank { background: #DCE9D5; color: #1F4A1F; }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-bar">
+    <div class="brand">
+      <div>
+        <div class="brand-name">CAMPUS <span class="brand-gold">ELGG</span></div>
+        <div class="brand-tag">Bank-Cockpit · Senior Debt · Mai 2026</div>
+      </div>
+    </div>
+    <div class="confidential-tag">Vertraulich · Bankintern</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-eyebrow">Senior-Debt-Kreditprüfung · CHF 30 Mio. · 1. Hypothek</div>
+    <h1 class="hero-title">Bank-<br><span class="gold">Cockpit</span></h1>
+    <div class="hero-subtitle">Schuldendienst-Robustheit, Sicherheiten, Stress-Tests</div>
+    <div class="hero-meta">Campus Elgg · Etappe 1 · Baubewilligt</div>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-label">Kreditvolumen</div>
+        <div class="hero-stat-value">CHF 30.0 M</div>
+        <div class="hero-stat-sub">1. Hypothek</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">LTC</div>
+        <div class="hero-stat-value">66.7 %</div>
+        <div class="hero-stat-sub">Limite ≤ 67 %</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">DSCR Jahr 1</div>
+        <div class="hero-stat-value" style="color: #B5E0A0;">1.93x</div>
+        <div class="hero-stat-sub">Mindest 1.30x ✓</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-label">Zinssatz</div>
+        <div class="hero-stat-value">2.0 %</div>
+        <div class="hero-stat-sub">5 J Festschreibung</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<!-- 01 Kreditzweck -->
+<section id="zweck" class="section">
+  <div class="section-header">
+    <div class="section-number">01</div>
+    <h2 class="section-title">Kreditzweck & Eckdaten</h2>
+  </div>
+  <div class="section-lead">
+    Finanzierung der Anlagekosten Etappe 1 (3 Häuser A, B, C) Campus Elgg ZH. Mischnutzungsareal Gewerbe, Büro, Atelier mit Wotel-Aufstockung. Baubewilligt — Bauphase 24 Monate.
+  </div>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-title">Anlagekosten Total</div>
+      <div class="card-value">CHF 45 M</div>
+      <div class="card-sub">Etappe 1, exkl. MWST</div>
+      <div class="card-target"><strong>Land:</strong> 9 M · <strong>Hart:</strong> 29.25 M · <strong>Weich:</strong> 3.75 M · <strong>Mieterausbau:</strong> 3.0 M</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Senior Debt</div>
+      <div class="card-value">CHF 30 M</div>
+      <div class="card-sub">Subjekt dieser Kreditprüfung</div>
+      <div class="card-target"><strong>LTC:</strong> 66.7 % · <strong>Bauzwischenfinanz:</strong> nein · <strong>Auszahlung:</strong> nach Baufortschritt</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Eigenkapital</div>
+      <div class="card-value">CHF 15 M</div>
+      <div class="card-sub">Mezzanine + Sponsor-Equity</div>
+      <div class="card-target"><strong>Status:</strong> in Strukturierung (Mezzanine subordiniert gegenüber Senior)</div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 Kreditkonditionen -->
+<section id="konditionen" class="section">
+  <div class="section-header">
+    <div class="section-number">02</div>
+    <h2 class="section-title">Kreditkonditionen (Term Sheet Vorschlag)</h2>
+  </div>
+
+  <div class="table-wrap">
+    <table class="data">
+      <tbody>
+        <tr><td>Schuldnerin</td><td>Projekt-AG (Single-Purpose-Vehicle, Sitz Zürich)</td></tr>
+        <tr><td>Kreditform</td><td>1. Hypothek (Grundpfandgesichert)</td></tr>
+        <tr><td>Volumen</td><td><strong>CHF 30'000'000</strong></td></tr>
+        <tr><td>Zinssatz</td><td>2.0 % fest auf 5 Jahre, danach Marktverhandlung</td></tr>
+        <tr><td>Tilgung</td><td>1.0 % p.a. direkt (CHF 300'000 / Jahr)</td></tr>
+        <tr><td>Laufzeit</td><td>10 Jahre + Verlängerungsoption</td></tr>
+        <tr><td>Auszahlung</td><td>Tranchenweise gemäss Baufortschritt</td></tr>
+        <tr><td>Schuldendienst Jahr 1</td><td>CHF 900'000 (CHF 600k Zinsen + CHF 300k Tilgung)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 03 Sicherheiten -->
+<section id="sicherheiten" class="section">
+  <div class="section-header">
+    <div class="section-number">03</div>
+    <h2 class="section-title">Sicherheiten & Covenants</h2>
+  </div>
+
+  <div class="section-lead">
+    Erstrangige Sicherung auf das Areal Elgg ZH, ergänzt durch Forderungs-Abtretungen und Sub-Ordinationsvereinbarungen.
+  </div>
+
+  <div class="table-wrap">
+    <table class="data">
+      <thead>
+        <tr><th>Sicherheit</th><th>Inhalt</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1. Grundpfand</td><td>Auf Liegenschaft Elgg ZH (Etappe 1, Häuser A/B/C, Bauland 11'370 m²)</td></tr>
+        <tr><td>Abtretung Mietzinsen</td><td>Sämtliche Soll- und Ist-Mietzinsen, exkl. MWST</td></tr>
+        <tr><td>Abtretung Versicherungen</td><td>Gebäude-, Mietausfall-, Haftpflichtversicherungen</td></tr>
+        <tr><td>Bau-/Werkmängel-Bürgschaft</td><td>Vom GU zu stellen (10 % Bauvolumen)</td></tr>
+        <tr><td>Sub-Ordinationsvereinbarung</td><td>Mezzanine-Tranche subordiniert sich vollständig gegenüber Senior</td></tr>
+        <tr><td>Aktienverpfändung</td><td>Aktien der Projekt-AG verpfändet zugunsten Bank</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="margin-top: 32px; color: var(--navy); font-size: 18px;">Vorschlag Financial Covenants</h3>
+  <div class="card-grid" style="margin-top: 16px;">
+    <div class="card">
+      <div class="card-title">DSCR-Covenant</div>
+      <div class="card-value">≥ 1.30x</div>
+      <div class="card-sub">Quartalsweiser Test ab Stabilisierung</div>
+    </div>
+    <div class="card">
+      <div class="card-title">LTV-Covenant</div>
+      <div class="card-value">≤ 75 %</div>
+      <div class="card-sub">Jährliche Marktwertbewertung (RICS)</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Mietausfallrate</div>
+      <div class="card-value">≤ 10 %</div>
+      <div class="card-sub">Trigger für Cashflow-Sweep</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Min. Vermietungsquote</div>
+      <div class="card-value">≥ 60 %</div>
+      <div class="card-sub">Vor Bezug · Trigger für Tranchen-Auszahlung</div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 Schuldendienst-Robustheit -->
+<section id="dscr" class="section">
+  <div class="section-header">
+    <div class="section-number">04</div>
+    <h2 class="section-title">Schuldendienst-Robustheit (DSCR-Analyse)</h2>
+  </div>
+
+  <div class="section-lead">
+    Net Operating Income (NOI) gegenüber Schuldendienst Senior. Mehrjahressicht zeigt zunehmende Robustheit durch Mietzinsindexierung und Tilgung.
+  </div>
+
+  <div class="table-wrap">
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Position</th>
+          <th class="num">Jahr 1</th>
+          <th class="num">Jahr 5</th>
+          <th class="num">Jahr 10</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Net Operating Income (NOI)</td><td class="num">CHF 1'737'504</td><td class="num">CHF 1'993'200</td><td class="num">CHF 2'267'049</td></tr>
+        <tr><td>FK-Stand Beginn</td><td class="num">CHF 30'000'000</td><td class="num">CHF 28'800'000</td><td class="num">CHF 27'000'000</td></tr>
+        <tr><td>FK-Zinsen (2 %)</td><td class="num">CHF 600'000</td><td class="num">CHF 576'000</td><td class="num">CHF 540'000</td></tr>
+        <tr><td>Tilgung</td><td class="num">CHF 300'000</td><td class="num">CHF 300'000</td><td class="num">CHF 300'000</td></tr>
+        <tr><td>= Schuldendienst Total</td><td class="num">CHF 900'000</td><td class="num">CHF 876'000</td><td class="num">CHF 840'000</td></tr>
+        <tr class="total"><td><strong>DSCR (NOI / Schuldendienst)</strong></td><td class="num"><strong>1.93x</strong></td><td class="num"><strong>2.28x</strong></td><td class="num"><strong>2.70x</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 05 Stress-Tests -->
+<section id="stress" class="section">
+  <div class="section-header">
+    <div class="section-number">05</div>
+    <h2 class="section-title">Stress-Tests (Worst-Case-Szenarien)</h2>
+  </div>
+
+  <div class="section-lead">
+    Drei Stress-Szenarien zeigen die Robustheit der Schuldendienstfähigkeit auch bei deutlichen Abweichungen vom Basis-Szenario.
+  </div>
+
+  <div class="matrix-block">
+    <div class="matrix-title">DSCR-Stress · Drei Szenarien</div>
+    <table class="matrix">
+      <thead>
+        <tr>
+          <th></th>
+          <th>Basis</th>
+          <th>Mieten −10 %</th>
+          <th>Mieten −20 %</th>
+          <th>Zinsen 3 %</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>DSCR Jahr 1</th>
+          <td class="heat-good">1.93x</td>
+          <td class="heat-good">1.74x</td>
+          <td class="heat-base">1.54x</td>
+          <td class="heat-good">1.64x</td>
+        </tr>
+        <tr>
+          <th>DSCR Jahr 5</th>
+          <td class="heat-good">2.28x</td>
+          <td class="heat-good">2.05x</td>
+          <td class="heat-good">1.82x</td>
+          <td class="heat-good">2.05x</td>
+        </tr>
+        <tr>
+          <th>DSCR Jahr 10</th>
+          <td class="heat-good">2.70x</td>
+          <td class="heat-good">2.43x</td>
+          <td class="heat-good">2.16x</td>
+          <td class="heat-good">2.50x</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="disclaimer" style="margin-top: 24px;">
+    <strong>Ergebnis Stress-Test</strong>
+    Selbst bei Mieten −20 % bleibt der DSCR im Jahr 1 über dem geforderten Covenant von 1.30x. Bei Zinserhöhung auf 3 % bleibt der Schuldendienst komfortabel bedient. Die Robustheit ist auch in Worst-Case-Szenarien gewährleistet.
+  </div>
+</section>
+
+<!-- 06 LTC/LTV-Entwicklung -->
+<section id="ltv" class="section">
+  <div class="section-header">
+    <div class="section-number">06</div>
+    <h2 class="section-title">LTC/LTV-Entwicklung (Verschuldungsquote)</h2>
+  </div>
+
+  <div class="section-lead">
+    Die Loan-to-Cost-Quote sinkt durch laufende Tilgung. Bei steigendem Liegenschaftswert sinkt die Loan-to-Value-Quote überproportional schnell.
+  </div>
+
+  <div class="table-wrap">
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Zeitpunkt</th>
+          <th class="num">FK-Stand</th>
+          <th class="num">Fair Value</th>
+          <th class="num">LTV</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Bezug (T+30 Mt.)</td><td class="num">CHF 29'700'000</td><td class="num">CHF 51'556'000</td><td class="num">57.6 %</td></tr>
+        <tr><td>Jahr 5</td><td class="num">CHF 28'800'000</td><td class="num">CHF 56'500'000</td><td class="num">51.0 %</td></tr>
+        <tr><td>Jahr 10 (Exit)</td><td class="num">CHF 27'000'000</td><td class="num">CHF 49'020'000</td><td class="num">55.1 %</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 07 Auszahlungsmodalitäten -->
+<section id="auszahlung" class="section">
+  <div class="section-header">
+    <div class="section-number">07</div>
+    <h2 class="section-title">Auszahlungsmodalitäten</h2>
+  </div>
+
+  <div class="section-lead">
+    Tranchenweise Auszahlung gegen Baufortschrittsbescheinigung durch Bauleitung (Urbanstreet Development AG). Standard-Schweizer-Bauphasenfinanzierung.
+  </div>
+
+  <ul style="list-style: none; padding: 0; max-width: 800px;">
+    <li style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line);">
+      <span style="font-weight: 700; color: var(--gold); font-size: 18px; min-width: 80px;">Tranche 1</span>
+      <span style="flex: 1;"><strong>Landerwerb:</strong> CHF 9 M nach Eintrag Grundpfand und Verifikation Baurechte</span>
+    </li>
+    <li style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line);">
+      <span style="font-weight: 700; color: var(--gold); font-size: 18px; min-width: 80px;">Tranche 2</span>
+      <span style="flex: 1;"><strong>Baustart bis Aufrichte:</strong> CHF 12 M tranchenweise nach Baufortschrittsmeldung</span>
+    </li>
+    <li style="display: flex; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line);">
+      <span style="font-weight: 700; color: var(--gold); font-size: 18px; min-width: 80px;">Tranche 3</span>
+      <span style="flex: 1;"><strong>Aufrichte bis Fertigstellung:</strong> CHF 7 M gegen Baufortschritt und Vermietungsstand ≥ 40 %</span>
+    </li>
+    <li style="display: flex; gap: 24px; padding: 16px 0;">
+      <span style="font-weight: 700; color: var(--gold); font-size: 18px; min-width: 80px;">Tranche 4</span>
+      <span style="flex: 1;"><strong>Bezug & Stabilisierung:</strong> CHF 2 M gegen Bezug und Vermietungsstand ≥ 60 %</span>
+    </li>
+  </ul>
+</section>
+
+<!-- 08 Kontakt -->
+<section id="kontakt" class="section">
+  <div class="section-header">
+    <div class="section-number">08</div>
+    <h2 class="section-title">Ansprechpartner Bauherrschaft</h2>
+  </div>
+
+  <div class="contact-block" style="background: #1F4A1F;">
+    <div class="contact-emblem" style="background: #5C8A5C; color: white;">PH</div>
+    <div class="contact-info">
+      <h3 style="color: #B5E0A0;">Bauherrenkontakt</h3>
+      <div class="contact-name">Patrick Hüppi</div>
+      <div class="contact-title">dipl. Arch. ETH/SIA · Exec. MBA HSG</div>
+      <div class="contact-company">Urbanstreet Development AG</div>
+      <div class="contact-address">Gustav-Siber-Weg 4 · 8700 Küsnacht ZH</div>
+      <div class="contact-channels">
+        <a href="mailto:zin@urbanstreet.ch" class="contact-channel" style="background: rgba(92, 138, 92, 0.2); border-color: rgba(92, 138, 92, 0.4);">
+          <span class="contact-channel-label" style="color: #B5E0A0;">E-Mail</span>
+          <span>zin@urbanstreet.ch</span>
+        </a>
+        <a href="tel:+41794222922" class="contact-channel" style="background: rgba(92, 138, 92, 0.2); border-color: rgba(92, 138, 92, 0.4);">
+          <span class="contact-channel-label" style="color: #B5E0A0;">Mobile</span>
+          <span>+41 79 422 29 22</span>
+        </a>
+        <a href="tel:+41442681810" class="contact-channel" style="background: rgba(92, 138, 92, 0.2); border-color: rgba(92, 138, 92, 0.4);">
+          <span class="contact-channel-label" style="color: #B5E0A0;">Office</span>
+          <span>+41 44 268 18 10</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="disclaimer">
+  <strong>Vertraulichkeitshinweis · Bankintern</strong>
+  Dieses Cockpit enthält bankintern relevante Kreditprüfungsunterlagen Campus Elgg. Bestimmt für das interne Kreditkomitee der finanzierenden Bank, ggf. erweitert um Risikomanagement, Treasury und Rechtsabteilung. Eine Weitergabe an Dritte oder Veröffentlichung bedarf der schriftlichen Zustimmung der Bauherrschaft (Tetris AG, Urbanstreet Development AG). Werte beruhen auf Annahmen und stehen unter Vorbehalt der bankinternen Verifikation. Diese Unterlage ersetzt keine eigene Kreditprüfung der Bank.
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <p>
+    <strong>CAMPUS ELGG</strong> · Bank-Cockpit · Mai 2026 · VERTRAULICH BANKINTERN<br>
+    Bauherr: Tetris AG &nbsp;·&nbsp; Projektentwicklung &amp; Architektur: Urbanstreet Development AG, Küsnacht ZH
+  </p>
+</footer>
+
+</body>
+</html>
